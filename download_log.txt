@@ -1,0 +1,26 @@
+[2026-04-08 12:26:26] SUCCESS stock_601288  shape=(1516, 15)
+[2026-04-08 12:26:28] SUCCESS stock_600036  shape=(1516, 15)
+[2026-04-08 12:26:31] SUCCESS stock_001979  shape=(1500, 15)
+[2026-04-08 12:26:34] SUCCESS stock_600104  shape=(1516, 15)
+[2026-04-08 12:26:37] SUCCESS stock_600519  shape=(1516, 15)
+[2026-04-08 12:26:39] SUCCESS stock_000858  shape=(1516, 15)
+[2026-04-08 12:26:42] SUCCESS stock_601857  shape=(1516, 15)
+[2026-04-08 12:26:45] SUCCESS stock_600900  shape=(1505, 15)
+[2026-04-08 12:26:48] SUCCESS stock_600050  shape=(1516, 15)
+[2026-04-08 12:26:51] SUCCESS stock_002468  shape=(1516, 15)
+[2026-04-08 12:59:30] SUCCESS index_000300  shape=(1515, 8)
+[2026-04-08 12:59:31] SUCCESS index_000905  shape=(1515, 8)
+
+[2026-04-08 13:00:15] FAILED  macro_cpi  Error: "None of [Index(['时间', '全国-同比'], dtype='object')] are in the [columns]"
+[2026-04-08 13:00:18] FAILED  macro_m2  Error: "['M2同比增长'] not in index"
+
+[2026-04-08 13:01:32] FAILED  macro_cpi  Error: "None of [Index(['时间', '全国-同比'], dtype='object')] are in the [columns]"
+[2026-04-08 13:01:34] FAILED  macro_m2  Error: "['M2同比增长'] not in index"
+
+[2026-04-08 13:12:09] FAILED  macro_cpi  Error: Unknown datetime string format, unable to parse: 2026年02月份, at position 0
+[2026-04-08 13:12:11] FAILED  macro_m2  Error: Unknown datetime string format, unable to parse: 2026年02月份, at position 0
+
+[2026-04-08 13:17:35] SUCCESS macro_cpi  shape=(74, 2)
+[2026-04-08 13:17:38] SUCCESS macro_m2  shape=(74, 2)
+
+[2026-04-08 13:32:16] SUCCESS finance  shape=(446, 4)

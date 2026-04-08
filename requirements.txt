@@ -1,0 +1,7 @@
+akshare
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+openpyxl
