@@ -60,7 +60,7 @@ dshw-p02/
 
 1. **克隆仓库**：
    ```bash
-   git clone https://github.com/[你的用户名]/dshw-p02.git
+   git clone https://github.com/mia-Tomato/dshw-p02.git
    cd dshw-p02
    ```
 
@@ -85,7 +85,7 @@ dshw-p02/
 
 ## GitHub 仓库
 
-[https://github.com/tomatowatotemooisiidesu/dshw-p02](https://github.com/tomatowatotemooisiidesu/dshw-p02)
+[https://github.com/mia-Tomato/dshw-p02](https://github.com/mia-Tomato/dshw-p02)
 
 ## 注意事项
 
